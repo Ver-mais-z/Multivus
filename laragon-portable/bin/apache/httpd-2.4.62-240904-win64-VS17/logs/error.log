@@ -1,0 +1,30 @@
+[Wed Jun 04 19:02:28.344054 2025] [mpm_winnt:notice] [pid 21336:tid 288] AH00455: Apache/2.4.62 (Win64) OpenSSL/3.0.15 PHP/8.3.16 configured -- resuming normal operations
+[Wed Jun 04 19:02:28.344054 2025] [mpm_winnt:notice] [pid 21336:tid 288] AH00456: Apache Lounge VS17 Server built: Sep  4 2024 10:31:52
+[Wed Jun 04 19:02:28.344054 2025] [core:notice] [pid 21336:tid 288] AH00094: Command line: 'C:\\Users\\Yran\\Downloads\\laragon-portable\\bin\\apache\\httpd-2.4.62-240904-win64-VS17\\bin\\httpd -d C:/Users/Yran/Downloads/laragon-portable/bin/apache/httpd-2.4.62-240904-win64-VS17'
+[Wed Jun 04 19:02:28.350889 2025] [mpm_winnt:notice] [pid 21336:tid 288] AH00418: Parent: Created child process 11552
+Apache server interrupted...
+025] [mpm_winnt:notice] [pid 11552:tid 444] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 04 19:02:55.374981 2025] [mpm_winnt:notice] [pid 21336:tid 288] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 04 19:02:57.414430 2025] [mpm_winnt:notice] [pid 11552:tid 444] AH00364: Child: All worker threads have exited.
+[Wed Jun 04 19:02:57.430261 2025] [mpm_winnt:notice] [pid 21336:tid 288] AH00430: Parent: Child process 11552 exited successfully.
+[Wed Jun 04 19:03:04.762506 2025] [mpm_winnt:notice] [pid 15092:tid 452] AH00455: Apache/2.4.62 (Win64) OpenSSL/3.0.15 PHP/8.3.16 configured -- resuming normal operations
+[Wed Jun 04 19:03:04.762506 2025] [mpm_winnt:notice] [pid 15092:tid 452] AH00456: Apache Lounge VS17 Server built: Sep  4 2024 10:31:52
+[Wed Jun 04 19:03:04.762506 2025] [core:notice] [pid 15092:tid 452] AH00094: Command line: 'C:\\Users\\Yran\\Downloads\\laragon-portable\\bin\\apache\\httpd-2.4.62-240904-win64-VS17\\bin\\httpd -d C:/Users/Yran/Downloads/laragon-portable/bin/apache/httpd-2.4.62-240904-win64-VS17'
+[Wed Jun 04 19:03:04.762506 2025] [mpm_winnt:notice] [pid 15092:tid 452] AH00418: Parent: Created child process 10332
+Apache server interrupted...
+025] [mpm_winnt:notice] [pid 10332:tid 440] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 04 19:04:03.800044 2025] [mpm_winnt:notice] [pid 15092:tid 452] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+Apache server interrupted...
+[Wed Jun 04 19:04:05.820991 2025] [mpm_winnt:notice] [pid 10332:tid 440] AH00364: Child: All worker threads have exited.
+[Wed Jun 04 19:04:14.280446 2025] [core:warn] [pid 16312:tid 444] AH00098: pid file C:/Users/Yran/Downloads/laragon-portable/bin/apache/httpd-2.4.62-240904-win64-VS17/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Jun 04 19:04:14.315754 2025] [mpm_winnt:notice] [pid 16312:tid 444] AH00455: Apache/2.4.62 (Win64) OpenSSL/3.0.15 PHP/8.3.16 configured -- resuming normal operations
+[Wed Jun 04 19:04:14.315754 2025] [mpm_winnt:notice] [pid 16312:tid 444] AH00456: Apache Lounge VS17 Server built: Sep  4 2024 10:31:52
+[Wed Jun 04 19:04:14.315754 2025] [core:notice] [pid 16312:tid 444] AH00094: Command line: 'C:\\Users\\Yran\\Downloads\\laragon-portable\\bin\\apache\\httpd-2.4.62-240904-win64-VS17\\bin\\httpd -d C:/Users/Yran/Downloads/laragon-portable/bin/apache/httpd-2.4.62-240904-win64-VS17'
+[Wed Jun 04 19:04:14.315754 2025] [mpm_winnt:notice] [pid 16312:tid 444] AH00418: Parent: Created child process 7452
+[Wed Jun 04 19:04:14.806192 2025] [mpm_winnt:notice] [pid 7452:tid 444] AH00354: Child: Starting 64 worker threads.
+[Thu Jun 05 19:08:29.466193 2025] [core:warn] [pid 21468:tid 460] AH00098: pid file C:/Users/Yran/Desktop/Codigo Whaticket/NovoMultivus/laragon-portable/bin/apache/httpd-2.4.62-240904-win64-VS17/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Jun 05 19:08:29.806436 2025] [mpm_winnt:notice] [pid 21468:tid 460] AH00455: Apache/2.4.62 (Win64) OpenSSL/3.0.15 PHP/8.3.16 configured -- resuming normal operations
+[Thu Jun 05 19:08:29.806436 2025] [mpm_winnt:notice] [pid 21468:tid 460] AH00456: Apache Lounge VS17 Server built: Sep  4 2024 10:31:52
+[Thu Jun 05 19:08:29.806436 2025] [core:notice] [pid 21468:tid 460] AH00094: Command line: 'C:\\Users\\Yran\\Desktop\\Codigo Whaticket\\NovoMultivus\\laragon-portable\\bin\\apache\\httpd-2.4.62-240904-win64-VS17\\bin\\httpd -d C:/Users/Yran/Desktop/Codigo Whaticket/NovoMultivus/laragon-portable/bin/apache/httpd-2.4.62-240904-win64-VS17'
+[Thu Jun 05 19:08:29.822209 2025] [mpm_winnt:notice] [pid 21468:tid 460] AH00418: Parent: Created child process 9692
+[Thu Jun 05 19:08:30.385039 2025] [mpm_winnt:notice] [pid 9692:tid 472] AH00354: Child: Starting 64 worker threads.

@@ -1,0 +1,3 @@
+2025/06/01 12:11:24 [notice] 23464#22400: signal process started
+2025/06/04 19:04:05 [notice] 8556#9432: signal process started
+2025/06/05 19:08:28 [emerg] 17288#10208: invalid number of arguments in "alias" directive in C:/Users/Yran/Desktop/Codigo Whaticket/NovoMultivus/laragon-portable/etc/nginx/alias/adminer.conf:3
